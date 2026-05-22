@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Untuk Kak Ivha 🎀</title>
+  <meta name="description" content="Sebuah halaman spesial untuk Kak Ivha, kakak terbaik di dunia." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&family=Kalam:wght@300;400;700&family=Patrick+Hand&family=Nunito:wght@400;600&display=swap" rel="stylesheet" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- SPLASH SCREEN — triggers music on click -->
+<div class="splash-overlay" id="splashOverlay">
+  <div class="splash-card">
+    <div class="splash-emoji">🎂</div>
+    <p class="splash-label">Ada sesuatu untukmu...</p>
+    <button class="splash-btn" id="splashBtn">Buka 🎁</button>
+  </div>
+</div>
+
+<!-- PROGRESS BAR -->
+<div id="progress-bar"></div>
+
+<!-- CURSOR -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-trail" id="cursorTrail"></div>
+
+<!-- FLOATING DECOR -->
+<div class="floating-decor" id="floatingDecor">
+  <span class="deco-teal">✦</span>
+  <span class="deco-coral">♡</span>
+  <span class="deco-teal">✧</span>
+  <span class="deco-yellow">✿</span>
+  <span class="deco-coral">⋆</span>
+  <span class="deco-teal">✦</span>
+  <span class="deco-yellow">❀</span>
+  <span class="deco-coral">✧</span>
+  <span class="deco-teal">♡</span>
+  <span class="deco-yellow">✦</span>
+</div>
+
+<!-- ══════════════════════════════════════════
+     SECTION 1 · HERO
+     ══════════════════════════════════════════ -->
+<section class="section-hero paper-bg" id="hero">
+  <div class="hero-band"></div>
+  <div class="hero-band hero-band-2"></div>
+  <div class="notebook-lines"></div>
+
+  <!-- Washi tape -->
+  <div class="hero-tape tape tape-teal hero-tape-l"></div>
+  <div class="hero-tape tape tape-coral hero-tape-r"></div>
+
+  <!-- Corner doodles -->
+  <div class="corner-doodle cd-tl">✿</div>
+  <div class="corner-doodle cd-br">♡</div>
+
+  <!-- Stamp hero -->
+  <div class="stamp stamp-teal hero-stamp" style="transform:rotate(12deg)">
+    Special Edition
+  </div>
+
+  <div class="hero-content">
+    <div class="hero-text-wrapper">
+
+      <!-- TEXT 1 -->
+      <div class="hero-text-first" id="heroTextFirst">
+        <p class="text-halo" id="haloText">Halo Ivha...</p>
+        <div class="hero-doodle-row">
+          <span>🌼</span><span>⭐</span><span>🌿</span>
+        </div>
+      </div>
+
+      <!-- TEXT 1.5 -->
+      <div class="hero-text-middle" id="heroTextMiddle" style="position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; opacity: 0; pointer-events: none;">
+        <p class="text-scroll" style="font-family: var(--f-hand); font-size: clamp(1.4rem, 4vw, 2rem); color: var(--text-dk); text-align: center; line-height: 1.4; max-width: 80%;">
+          scroll terus sampai tidak bisa di scroll lagi, dan jangan lupa mainkan gamenya ya
+        </p>
+      </div>
+
+      <!-- TEXT 2 -->
+      <div class="hero-text-second" id="heroTextSecond">
+        <p class="text-kakak" id="kakakText">Kakak terbaik</p>
+        <p class="text-kakak-sub" id="kakakSub">di dunia 😊</p>
+        <div class="star-row">
+          <span>🌟</span><span>💛</span><span>🌟</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="scroll-hint" id="scrollHint">
+    <span>scroll ke bawah yuk~</span>
+    <div class="scroll-arrow">↓</div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     SECTION 2 · SCRAPBOOK BOOK
+     ══════════════════════════════════════════ -->
+<section class="section-book" id="bookSection">
+  <div class="section-title-wrapper" style="padding-top:2rem; position:relative; z-index:3;">
+    <div class="title-tag">📷 Album</div>
+    <h2 class="section-title">
+      you.
+      <span class="title-underline" id="bookTitleLine"></span>
+    </h2>
+  </div>
+
+  <div class="book-scene" id="bookScene">
+    <div class="book" id="book">
+
+      <!-- COVER -->
+      <div class="book-cover" id="bookCover">
+        <div class="cover-content">
+          <div class="cover-tape tape tape-yellow cover-tape-1"></div>
+          <div class="cover-tape tape tape-coral cover-tape-2"></div>
+          <h3 class="cover-title">My<br/>Scrapbook</h3>
+          <p class="cover-subtitle">~ memories ~</p>
+          <div class="cover-doodles">🌼 ⭐ 🌿 🎀</div>
+          <div class="cover-stamp">2025 ✦</div>
+        </div>
+      </div>
+
+      <!-- PAGE 1 -->
+      <div class="book-page page-1" id="page1">
+        <div class="page-inner">
+          <div class="page-tape tape tape-teal pt-top"></div>
+          <div class="page-handwriting">hal. 01</div>
+          <!-- stamps -->
+          <div class="page-stamp ps-1">memories</div>
+
+          <div class="photo-slot photo-a">
+            <div class="polaroid tilt-n5">
+              <div class="pol-tape tape tape-coral"></div>
+              <img src="foto/WhatsApp Image 2026-05-22 at 11.43.36.jpeg" alt="foto 1" loading="lazy" />
+              <p class="polaroid-caption">🌸 so cute!</p>
+            </div>
+          </div>
+          <div class="photo-slot photo-b">
+            <div class="polaroid tilt-p3">
+              <div class="tape-c tc-tl tape tape-teal"></div>
+              <img src="foto/WhatsApp Image 2026-05-22 at 11.43.37.jpeg" alt="foto 2" loading="lazy" />
+              <p class="polaroid-caption">✨ sweet</p>
+            </div>
+          </div>
+          <div class="photo-slot photo-c">
+            <div class="polaroid tilt-p2">
+              <div class="tape-c tc-tr tape tape-yellow"></div>
+              <img src="foto/WhatsApp Image 2026-05-22 at 11.43.37 (1).jpeg" alt="foto 3" loading="lazy" />
+              <p class="polaroid-caption">💛 lucu banget</p>
+            </div>
+          </div>
+
+          <div class="page-doodle pd-star-1">⋆</div>
+          <div class="page-doodle pd-heart-1">♡</div>
+        </div>
+      </div>
+
+      <!-- PAGE 2 -->
+      <div class="book-page page-2" id="page2">
+        <div class="page-inner">
+          <div class="page-tape tape tape-coral pt-bottom"></div>
+          <div class="page-handwriting">hal. 02</div>
+          <div class="page-stamp ps-2">precious</div>
+
+          <div class="photo-slot photo-d">
+            <div class="polaroid tilt-p6">
+              <div class="tape-c tc-bl tape tape-teal"></div>
+              <img src="foto/WhatsApp Image 2026-05-22 at 11.47.47.jpeg" alt="foto 4" loading="lazy" />
+              <p class="polaroid-caption">🎀 bestie!</p>
+            </div>
+          </div>
+          <div class="photo-slot photo-e">
+            <div class="polaroid tilt-n3">
+              <div class="pol-tape tape tape-yellow"></div>
+              <img src="foto/WhatsApp Image 2026-05-22 at 11.47.48.jpeg" alt="foto 5" loading="lazy" />
+              <p class="polaroid-caption">🌿 cantik!</p>
+            </div>
+          </div>
+          <div class="photo-slot photo-f">
+            <div class="polaroid tilt-n6">
+              <div class="tape-c tc-br tape tape-coral"></div>
+              <img src="foto/WhatsApp Image 2026-05-22 at 11.47.48 (1).jpeg" alt="foto 6" loading="lazy" />
+              <p class="polaroid-caption">✿ adorable~</p>
+            </div>
+          </div>
+
+          <div class="page-doodle pd-flow-1">✿</div>
+          <div class="page-doodle pd-star-2">✦</div>
+        </div>
+      </div>
+
+      <!-- PAGE 3 -->
+      <div class="book-page page-3" id="page3">
+        <div class="page-inner">
+          <div class="page-tape tape tape-yellow pt-side"></div>
+          <div class="page-handwriting">hal. 03</div>
+          <div class="page-stamp ps-3">forever</div>
+
+          <div class="photo-slot photo-g">
+            <div class="polaroid tilt-n4">
+              <div class="pol-tape tape tape-teal pol-tape-b"></div>
+              <img src="foto/WhatsApp Image 2026-05-22 at 11.47.48 (2).jpeg" alt="foto 7" loading="lazy" />
+              <p class="polaroid-caption">💛 the best!</p>
+            </div>
+          </div>
+          <div class="photo-slot photo-h">
+            <div class="polaroid tilt-p5">
+              <div class="tape-c tc-tl tape tape-coral"></div>
+              <img src="foto/WhatsApp Image 2026-05-22 at 11.47.49.jpeg" alt="foto 8" loading="lazy" />
+              <p class="polaroid-caption">🌸 always~</p>
+            </div>
+          </div>
+          <div class="photo-slot photo-i">
+            <div class="polaroid tilt-n2">
+              <div class="tape-c tc-tr tape tape-teal"></div>
+              <img src="foto/WhatsApp Image 2026-05-22 at 11.47.49 (1).jpeg" alt="foto 9" loading="lazy" />
+              <p class="polaroid-caption">⭐ forever!</p>
+            </div>
+          </div>
+
+          <div class="page-doodle pd-heart-2">♡</div>
+          <div class="page-doodle pd-flow-2">❀</div>
+        </div>
+      </div>
+
+      <!-- BACK COVER -->
+      <div class="book-back-cover" id="bookBackCover">
+        <div class="back-cover-content">
+          <p>The End~</p>
+          <span style="font-size:2rem;">🌼</span>
+        </div>
+      </div>
+
+    </div><!-- /.book -->
+  </div><!-- /.book-scene -->
+
+  <div class="torn-edge torn-bottom"></div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     SECTION 3 · SURAT & AMPLOP (Scroll-Driven)
+     ══════════════════════════════════════════ -->
+<section class="section-letter paper-bg" id="letterSection">
+  <div class="letter-grid-bg"></div>
+  <div class="letter-deco-stamp">Air Mail ✈</div>
+  <div class="letter-deco-star">❀</div>
+
+  <!-- Full-height scene (pinned by GSAP) -->
+  <div class="letter-scene" id="letterScene">
+
+    <!-- Title -->
+    <div class="letter-title-wrap" id="letterTitleWrap">
+      <div class="title-tag">💌 Surat</div>
+      <h2 class="section-title">
+        Ada Surat Untukmu~
+        <span class="title-underline" id="letterTitleLine"></span>
+      </h2>
+    </div>
+
+    <!-- ENVELOPE (Top part) -->
+    <div class="envelope-container" id="envelopeContainer">
+      <div class="envelope" id="envelope">
+        <div class="envelope-body">
+          <div class="env-texture"></div>
+          <div class="env-stamp-tl">Posted ✦</div>
+          <div class="envelope-icon">💌</div>
+          <p class="envelope-label">Untuk: Kak Ivha</p>
+          <p class="envelope-hint">↓ scroll untuk membuka ↓</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- MASK & PAPER (Bottom part) -->
+    <div class="paper-mask" id="paperMask">
+      <div class="binder-paper" id="binderPaper">
+          <div class="binder-spine">
+            <div class="binder-hole"></div>
+            <div class="binder-hole"></div>
+            <div class="binder-hole"></div>
+          </div>
+          <div class="binder-page">
+            <div class="binder-header">
+              <span class="binder-to">To: Kak Ivha ♡</span>
+              <span class="binder-date">2025 ✦</span>
+            </div>
+            <div class="binder-divider"></div>
+            <p class="binder-greeting">Halo ka ivha, Happy birthday yaa....</p>
+            <p class="binder-body">
+              Always keeping you in my best thoughts and wishes, sebenernya si udah gabutuh doa lagi kayanya ya, soalnya doa terbaik dari mamah dan abah untuk kakak aku yang bakti nya luar biasa pasti udah sangat kuat. Aku beruntung punya kakak-kakak aku sekarang, termasuk Ka Ivha yang selalu support aku, keluarga kita, dan jadi tempat aku belajar banyak hal. Semoga lembaran usia yang baru ini penuh cerita seru ya, dan pastinya bahagia selalu. Doain aku bisa secepatnya isi posisi ka ivha sekarang ya.
+              <br/><br/>
+              Love u, my sister.
+            </p>
+            <p class="binder-sig">Have a great one!</p>
+            <div class="binder-footer-deco">🌼 ⭐ 🌿 💛</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div><!-- /.letter-scene -->
+</section>
+
+
+
+<!-- ══════════════════════════════════════════
+     SECTION 4 · MINI GAME
+     ══════════════════════════════════════════ -->
+<section class="section-game" id="gameSection">
+  <div class="game-bg-dots"></div>
+  <div class="torn-edge torn-top-game"></div>
+
+  <div class="section-title-wrapper" style="margin-top:2rem;">
+    <div class="title-tag">🎮 Game</div>
+    <h2 class="section-title">
+      Whack-a-Rab!
+      <span class="title-underline" id="gameTitleLine"></span>
+    </h2>
+  </div>
+  <p class="game-subtitle">Klik mukanya sebelum kabur~ 😄</p>
+
+  <!-- Instructions Card -->
+  <div class="game-instructions" id="gameInstructions">
+    <span class="inst-stamp-corner">How to Play</span>
+    <p><strong>Cara Main Whack-a-Rab!</strong></p>
+    <div class="inst-steps">
+      <div class="inst-step"><span class="inst-icon">🎮</span><span>Tekan Start</span></div>
+      <div class="inst-step"><span class="inst-icon">👀</span><span>Tunggu muka muncul</span></div>
+      <div class="inst-step"><span class="inst-icon">👆</span><span>Klik cepat!</span></div>
+      <div class="inst-step"><span class="inst-icon">⏱️</span><span>30 detik</span></div>
+    </div>
+  </div>
+
+  <!-- HUD -->
+  <div class="game-hud">
+    <div class="hud-card hud-card-teal">
+      <span class="hud-label">Skor</span>
+      <span class="hud-value" id="scoreDisplay">0</span>
+    </div>
+    <div class="hud-card hud-card-coral">
+      <span class="hud-label">Waktu</span>
+      <span class="hud-value" id="timerDisplay">30</span>
+    </div>
+    <div class="hud-card hud-card-yellow">
+      <span class="hud-label">Level</span>
+      <span class="hud-value" id="levelDisplay">😊</span>
+    </div>
+  </div>
+
+  <!-- GRID -->
+  <div class="game-grid" id="gameGrid">
+
+    <!-- Box 0 -->
+    <div class="gift-box" id="box0" data-index="0">
+      <div class="gift-lid"><div class="gift-ribbon-h"></div><div class="gift-bow"></div></div>
+      <div class="gift-body"><div class="gift-ribbon-v"></div><div class="gift-ribbon-h2"></div></div>
+      <div class="rabbit-popup" id="rabbit0">
+        <div class="rabbit-face">
+          <img src="rab.jpeg" alt="karakter" />
+        </div>
+        <div class="hit-effect" id="hitEffect0"></div>
+      </div>
+    </div>
+
+    <!-- Box 1 -->
+    <div class="gift-box" id="box1" data-index="1">
+      <div class="gift-lid"><div class="gift-ribbon-h"></div><div class="gift-bow"></div></div>
+      <div class="gift-body"><div class="gift-ribbon-v"></div><div class="gift-ribbon-h2"></div></div>
+      <div class="rabbit-popup" id="rabbit1">
+        <div class="rabbit-face">
+          <img src="rab.jpeg" alt="karakter" />
+        </div>
+        <div class="hit-effect" id="hitEffect1"></div>
+      </div>
+    </div>
+
+    <!-- Box 2 -->
+    <div class="gift-box" id="box2" data-index="2">
+      <div class="gift-lid"><div class="gift-ribbon-h"></div><div class="gift-bow"></div></div>
+      <div class="gift-body"><div class="gift-ribbon-v"></div><div class="gift-ribbon-h2"></div></div>
+      <div class="rabbit-popup" id="rabbit2">
+        <div class="rabbit-face">
+          <img src="rab.jpeg" alt="karakter" />
+        </div>
+        <div class="hit-effect" id="hitEffect2"></div>
+      </div>
+    </div>
+
+    <!-- Box 3 -->
+    <div class="gift-box" id="box3" data-index="3">
+      <div class="gift-lid"><div class="gift-ribbon-h"></div><div class="gift-bow"></div></div>
+      <div class="gift-body"><div class="gift-ribbon-v"></div><div class="gift-ribbon-h2"></div></div>
+      <div class="rabbit-popup" id="rabbit3">
+        <div class="rabbit-face">
+          <img src="rab.jpeg" alt="karakter" />
+        </div>
+        <div class="hit-effect" id="hitEffect3"></div>
+      </div>
+    </div>
+
+    <!-- Box 4 -->
+    <div class="gift-box" id="box4" data-index="4">
+      <div class="gift-lid"><div class="gift-ribbon-h"></div><div class="gift-bow"></div></div>
+      <div class="gift-body"><div class="gift-ribbon-v"></div><div class="gift-ribbon-h2"></div></div>
+      <div class="rabbit-popup" id="rabbit4">
+        <div class="rabbit-face">
+          <img src="rab.jpeg" alt="karakter" />
+        </div>
+        <div class="hit-effect" id="hitEffect4"></div>
+      </div>
+    </div>
+
+    <!-- Box 5 -->
+    <div class="gift-box" id="box5" data-index="5">
+      <div class="gift-lid"><div class="gift-ribbon-h"></div><div class="gift-bow"></div></div>
+      <div class="gift-body"><div class="gift-ribbon-v"></div><div class="gift-ribbon-h2"></div></div>
+      <div class="rabbit-popup" id="rabbit5">
+        <div class="rabbit-face">
+          <img src="rab.jpeg" alt="karakter" />
+        </div>
+        <div class="hit-effect" id="hitEffect5"></div>
+      </div>
+    </div>
+
+  </div><!-- /.game-grid -->
+
+  <!-- Controls -->
+  <div class="game-controls">
+    <button class="btn-start" id="startBtn" onclick="startGame()">🎮 Start Game!</button>
+    <button class="btn-start hidden" id="restartBtn" onclick="restartGame()" style="background:linear-gradient(135deg,var(--teal),var(--teal-dk)); box-shadow:4px 5px 0 var(--teal-dkr);">🔄 Main Lagi!</button>
+  </div>
+
+  <!-- Game Over Popup -->
+  <div class="game-popup" id="gamePopup">
+    <div class="popup-inner">
+      <div class="popup-stamp">Yeay!</div>
+      <div class="popup-confetti" id="popupConfetti">🎉🎊🎉🎊🎉</div>
+      <h3 class="popup-title" id="popupTitle">Hebat!</h3>
+      <p class="popup-message" id="popupMessage">Kak Ivha menang!</p>
+      <div class="popup-score">
+        Skor kamu: <span class="popup-score-val" id="popupScore">0</span>
+      </div>
+      <button class="btn-start" onclick="restartGame()">🐾 Main Lagi!</button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer-love">
+    <p>made with 💛 for kak ivha</p>
+    <div class="footer-deco">✦ ✿ ♡    </div>
+  </div>
+</section>
+
+<!-- AUDIO PLAYER -->
+<audio id="bgMusic" loop>
+  <source src="lagu.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>
